@@ -1,5 +1,3 @@
-# SPRINT 0
-
 ##  1. Generalidades del proyecto
 
 ### 1.1 Descripción del Problema y su Solución Software
@@ -26,8 +24,8 @@ A continuación, se presenta la distribución de roles y responsabilidades del e
 |------------------------|---------------------------|-----------------------------|---------------------|
 | **[Camilo Cordoba Bedoya]**        | [ccordobab@eafit.edu.co]   | **Scrum Master**            | Facilita el proceso ágil, elimina impedimentos y asegura el cumplimiento de Scrum. |
 |                        |                           | **Desarrollador Backend**   | Encargado de la lógica del negocio, base de datos y servicios del sistema. |
-|                        |                           | **Administrador de Repositorio** | Responsable del control de versiones y buenas prácticas en el código. |
-| **[Danna Carolina Mendoza Burgos]**      | [dcmendozab@eafit.edu.co]   | **Arquitecto de Software**  | Diseña la estructura del software y define la arquitectura tecnológica del sistema. |
+|                        |                           | **Arquitecto de Software** | Responsable del control de versiones y buenas prácticas en el código. |
+| **[Danna Carolina Mendoza Burgos]**      | [dcmendozab@eafit.edu.co]   | **Administrador de Repositorio**  | Diseña la estructura del software y define la arquitectura tecnológica del sistema. |
 |                        |                           | **Desarrollador Frontend**  | Diseña y desarrolla la interfaz de usuario del sistema. |
 |                        |                           | **QA Tester**               | Asegura la calidad del software mediante pruebas y validaciones. |
 | **Product Owner**      | [product.owner@ejemplo.com] | **Product Owner**           | Define y prioriza las características del producto basándose en las necesidades del usuario. |
