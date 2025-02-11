@@ -1,10 +1,10 @@
-# 🏢 Sistema de Gestión Residencial - **DOMUS**
+# Sistema de Gestión Residencial - **DOMUS**
 
 Bienvenido a la documentación oficial de **DOMUS**, un sistema de administración eficiente para conjuntos residenciales y propiedades horizontales.
 
 ---
 
-## 📌 ¿Qué es DOMUS?
+## ¿Qué es DOMUS?
 DOMUS es una plataforma que facilita la gestión de conjuntos residenciales, optimizando procesos como:
 - Administración de pagos y facturación.
 - Reservas de áreas comunes.
@@ -15,21 +15,21 @@ Desarrollado con **Dart (Backend), Flutter (Frontend) y Hive (Base de Datos)**, 
 
 ---
 
-## 🚀 Características Principales
-✔ **Gestión Administrativa:** Control total de residentes, pagos y normativas.  
-✔ **Plataforma Multidispositivo:** Accesible desde computadoras y móviles.  
-✔ **Sistema de Pagos (PSE):** Transacciones seguras y eficientes.  
-✔ **Notificaciones en Tiempo Real:** Mantén informados a los residentes.  
-✔ **Seguridad y Control:** Almacenamiento seguro con Hive.  
+## Características Principales
+- **Gestión Administrativa:** Control total de residentes, pagos y normativas.  
+- **Plataforma Multidispositivo:** Accesible desde computadoras y móviles.  
+- **Sistema de Pagos (PSE):** Transacciones seguras y eficientes.  
+- **Notificaciones en Tiempo Real:** Mantén informados a los residentes.  
+- **Seguridad y Control:** Almacenamiento seguro con Hive.  
 
 ---
 
-## 📂 Documentación
-🔹 [Definición del Producto](./definicion-producto.md)  
+## Documentación
+- [Definición del Producto](./definicion-producto.md)  
 
 ---
 
-## 🛠 Tecnologías Utilizadas
+## Tecnologías Utilizadas
 - **Backend:** Dart  
 - **Frontend:** Flutter  
 - **Base de Datos:** Hive  
@@ -37,15 +37,15 @@ Desarrollado con **Dart (Backend), Flutter (Frontend) y Hive (Base de Datos)**, 
 
 ---
 
-## 👥 Equipo de Desarrollo
+## Equipo de Desarrollo
 | Nombre | Rol |
 |--------|-----|
 | Danna Mendoza | Scrum Master, Backend Developer y Administrador del Repositorio|
 | Camilo Cordoba | Arquitecto de Software, Frontend Developer y QA Tester |
 
-📌 Para más información, consulta nuestra documentación detallada.  
+Para más información, consulta nuestra documentación detallada.  
 
 ---
 
-📢 **Mantente actualizado** con las mejoras y nuevas funcionalidades de DOMUS.  
-🚀 **¡Optimiza la gestión de tu conjunto residencial con DOMUS!**
+**Mantente actualizado** con las mejoras y nuevas funcionalidades de DOMUS.  
+**¡Optimiza la gestión de tu conjunto residencial con DOMUS!**
