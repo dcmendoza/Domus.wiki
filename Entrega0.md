@@ -294,11 +294,26 @@ Properix es una solución integral para la gestión de propiedades horizontales,
 
 ---
 
+## Sección 3: User Story Mapping y Backlog del Producto
 
-## Sección 3. User story mapping y Backlog del producto
+### 3.1 Story Mapping
+El **User Story Mapping** del sistema ha sido diseñado para organizar visualmente las funcionalidades clave del producto. Se estructuró en **Canva** siguiendo la siguiente jerarquía:
 
-## Story mapping
-<img width="703" alt="image" src="https://github.com/user-attachments/assets/dc6e06be-c0d4-490a-adb5-add70aba4fce" />
+- **Categorías principales** (Ejemplo: Autenticación, Gestión de Mantenimiento, Finanzas, etc.).
+- **Funcionalidades dentro de cada categoría** (Ejemplo: Registro, Inicio de sesión, Reservas de áreas comunes).
+- **Historias de usuario específicas** organizadas por prioridad.
+
+![image](https://github.com/user-attachments/assets/757d5141-db62-48a4-a5c4-0efa2d6235c7)
+
+---
+
+### 3.2 Backlog del Producto y Sprints Planning
+El **Backlog** del producto ha sido documentado en nuestra plataforma de gestión de proyectos. Se han definido más de **20 historias de usuario**, agrupadas en **épicas** según la funcionalidad principal del sistema.
+
+🔗 **Enlace al Backlog en la plataforma de gestión de proyectos:** [Insertar enlace]
+
+---
+
 
 
 
