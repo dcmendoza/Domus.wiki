@@ -14,6 +14,6 @@
 🔗 **External Resources**  
 - [Flutter Documentation](https://docs.flutter.dev/)  
 - [Dart Official Docs](https://dart.dev/guides)  
-- [Hive Database Docs](https://docs.hivedb.dev/)  
+- [Hive Database Docs](https://pub.dev/documentation/hive/latest/)  
 
 ***  
