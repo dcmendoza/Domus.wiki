@@ -2,17 +2,12 @@
 
 - [🏠 Home](./Home)
 - [📦 Entrega 0](./Entrega0)
-- [📌 User Story Mapping & Backlog](./User-Story-Mapping-Backlog)
-- [🛠 Tecnologías Utilizadas](./Tecnologias-Utilizadas)
-- [📄 Documentación](./Documentacion)
-- [👥 Equipo de Desarrollo](./Equipo-De-Desarrollo)
+- [📌 User Story Mapping & Backlog](https://github.com/users/dcmendoza/projects/11)
 
 ---
 
 💡 **Quick Links**  
-- [Project Repository](https://github.com/TU_USUARIO/TU_REPOSITORIO)  
-- [Issues](https://github.com/TU_USUARIO/TU_REPOSITORIO/issues)  
-- [Pull Requests](https://github.com/TU_USUARIO/TU_REPOSITORIO/pulls)
+- [Project Repository](https://github.com/dcmendoza/Domus)  
 
 ---
 
