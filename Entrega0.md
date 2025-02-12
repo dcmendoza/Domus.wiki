@@ -310,7 +310,7 @@ El **User Story Mapping** del sistema ha sido diseñado para organizar visualmen
 ### 3.2 Backlog del Producto y Sprints Planning
 El **Backlog** del producto ha sido documentado en nuestra plataforma de gestión de proyectos. Se han definido más de **20 historias de usuario**, agrupadas en **épicas** según la funcionalidad principal del sistema.
 
-🔗 **Enlace al Backlog en la plataforma de gestión de proyectos:** [Insertar enlace]
+🔗 **Enlace al Backlog en la plataforma de gestión de proyectos:** [[Backlog](https://github.com/users/dcmendoza/projects/11)]
 
 ---
 
