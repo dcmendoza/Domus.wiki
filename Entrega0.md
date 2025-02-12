@@ -245,56 +245,56 @@ En esta sección se presentan tres aplicaciones existentes que ofrecen funcional
 
 ---
 
-## **1. CondoControl**
+#### **1. CondoControl**
 **URL:** [https://www.condocontrol.com/es/](https://www.condocontrol.com/es/)  
 
-### **Descripción**  
+##### **Descripción**  
 CondoControl es una plataforma que ofrece herramientas para la administración eficiente de propiedades horizontales. Se especializa en la automatización de tareas como facturación, mantenimiento y gestión de personal.  
 
-### **Diferencias con Nuestro Proyecto**  
+##### **Diferencias con Nuestro Proyecto**  
 - **Mayor enfoque en la automatización de tareas** (facturación automática, control de mantenimientos y personal).  
 - No cuenta con una **gestión integral del personal** con horarios y permisos automatizados.  
 - Nuestra aplicación ofrecerá **una experiencia móvil optimizada** con Flutter, mientras que CondoControl tiene una interfaz más enfocada en la web.  
 
-### **Capturas de pantalla**  
+##### **Capturas de pantalla**  
 ![image](https://github.com/user-attachments/assets/c9983ce8-f68c-4f9e-8193-909380a7a449)  
 ![image](https://github.com/user-attachments/assets/3925a3ee-86f7-4ab0-ba2d-ff9f82ebc9e2)  
 
 ---
 
-## **2. Tu Condominio**
+#### **2. Tu Condominio**
 **URL:** [https://consultatucondominio.com/](https://consultatucondominio.com/)  
 
-### **Descripción**  
+##### **Descripción**  
 Tu Condominio es una aplicación enfocada en la gestión financiera de conjuntos residenciales. Permite llevar control de ingresos, egresos y generar reportes financieros detallados.  
 
-### **Diferencias con Nuestro Proyecto**  
+##### **Diferencias con Nuestro Proyecto**  
 - Está centrada en **gestión financiera**, pero carece de herramientas para la administración del personal y mantenimiento.  
 - Nuestra aplicación incluirá **seguimiento de mantenimiento**, **gestión de turnos y permisos del personal**, y **automatización de reportes de mantenimiento**, funcionalidades con las que Tu Condominio no cuenta.  
 - Nuestro sistema ofrecerá **notificaciones en tiempo real**, algo limitado en Tu Condominio.  
 
-### **Captura de pantalla**  
+##### **Captura de pantalla**  
 ![image](https://github.com/user-attachments/assets/c838009f-7670-4895-8f47-271686378151)  
 
 ---
 
-## **3. Properix**
+#### **3. Properix**
 **URL:** [https://www.properix.com/](https://www.properix.com/)  
 
-### **Descripción**  
+##### **Descripción**  
 Properix es una solución integral para la gestión de propiedades horizontales, combinando herramientas de administración financiera y comunicación con los residentes.  
 
-### **Diferencias con Nuestro Proyecto**  
+##### **Diferencias con Nuestro Proyecto**  
 - Su **aplicación móvil no está completamente optimizada**, y algunas funciones solo están disponibles en la versión web.  
 - Nuestro sistema, desarrollado en **Flutter**, brindará **una experiencia móvil fluida** con acceso completo a todas las funciones desde cualquier dispositivo.  
 - Carece de una **gestión avanzada del personal**, mientras que nuestra solución incluirá módulos específicos para **horarios, permisos y seguimiento de tareas**.  
 
-### **Captura de pantalla**  
+##### **Captura de pantalla**  
 ![image](https://github.com/user-attachments/assets/e63eca48-80ac-44bd-973b-73652783a01c)  
 
 ---
 
-## Sección 3: User Story Mapping y Backlog del Producto
+## 3. User Story Mapping y Backlog del Producto
 
 ### 3.1 Story Mapping
 El **User Story Mapping** del sistema ha sido diseñado para organizar visualmente las funcionalidades clave del producto. Se estructuró en **Canva** siguiendo la siguiente jerarquía:
