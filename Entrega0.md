@@ -210,7 +210,6 @@ A continuación, se presentan los requisitos funcionales estructurados en **hist
 
 #### **Gestión de Usuarios y Accesos**  
 - Yo como **usuario** quiero poder **registrarme en el sistema con mis credenciales** para acceder a mis funcionalidades según mi rol.  
-- Yo como **administrador** quiero poder **asignar permisos a los usuarios** para restringir el acceso a ciertos módulos según su rol.  
 - Yo como **usuario** quiero poder **recuperar mi contraseña en caso de olvido** para no perder acceso a la aplicación.  
 - Yo como **administrador** quiero poder **gestionar los roles y permisos de los usuarios** para definir qué acciones pueden realizar en la plataforma.  
 
