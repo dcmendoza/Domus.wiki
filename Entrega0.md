@@ -53,9 +53,9 @@ El sistema está diseñado para facilitar la gestión de conjuntos residenciales
 El sistema interactuará con diferentes plataformas y dispositivos para garantizar su funcionamiento óptimo:
 
 ##### **Software**
-- **Backend:** Desarrollado en **Dart**
-- **Frontend:** Aplicación móvil desarrollada con **Flutter**, proporcionando una interfaz moderna y responsiva.
-- **Base de Datos:** Uso de **Hive**, una base de datos ligera y rápida para almacenamiento local sin necesidad de un servidor SQL.
+- **Backend:** Desarrollado en Odoo
+- **Frontend:** Aplicación móvil desarrollada con Odoo y personalizables con PHP.
+- **Base de Datos:** Uso de PostgreSQL debido a su integracion con Odoo.
 - **Sistema de Pagos Electrónicos:** Integración con **PSE** para permitir pagos electrónicos directos desde cuentas bancarias.
 
 ##### **Hardware**
