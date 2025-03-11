@@ -3,7 +3,7 @@
 - [🏠 Home](./Home)
 - [📦 Entrega 0](./Entrega0)
 - [📦 Entrega 1](./Entrega1)
-- [📌 User Story Mapping & Backlog](https://github.com/users/dcmendoza/projects/11)
+- [📌 Backlog](https://github.com/users/dcmendoza/projects/11)
 
 ---
 
@@ -14,7 +14,6 @@
 
 🔗 **External Resources**  
 - [Flutter Documentation](https://docs.flutter.dev/)  
-- [Dart Official Docs](https://dart.dev/guides)  
-- [Hive Database Docs](https://pub.dev/documentation/hive/latest/)  
+- [Dart Official Docs](https://dart.dev/guides)   
 
 ***  
