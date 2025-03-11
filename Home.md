@@ -11,8 +11,6 @@ DOMUS es una plataforma que facilita la gestión de conjuntos residenciales, opt
 ✅ **Gestión de quejas y reclamos.**  
 ✅ **Comunicación efectiva entre residentes y administración.**  
 
-💡 Desarrollado con **Dart (Backend), Flutter (Frontend) y Hive (Base de Datos)**, ofrece una experiencia moderna, intuitiva y eficiente.  
-
 ---
 
 ## 🚀 Características Principales  
@@ -20,28 +18,16 @@ DOMUS es una plataforma que facilita la gestión de conjuntos residenciales, opt
 - 📱 **Plataforma Multidispositivo:** Accesible desde computadoras y móviles.  
 - 💳 **Sistema de Pagos (PSE):** Transacciones seguras y eficientes.  
 - 🔔 **Notificaciones en Tiempo Real:** Mantén informados a los residentes.  
-- 🔐 **Seguridad y Control:** Almacenamiento seguro con Hive.  
-
----
-
-## 📄 Documentación  
-📌 [Definición del Producto](./definicion-producto.md)  
-
----
-
-## 🛠️ Tecnologías Utilizadas  
-- 🎯 **Backend:** Dart  
-- 📲 **Frontend:** Flutter  
-- 🗂 **Base de Datos:** Hive  
-- 💰 **Sistema de Pagos:** PSE  
+- 🔐 **Seguridad y Control:** Almacenamiento seguro.  
 
 ---
 
 ## 👥 Equipo de Desarrollo  
 | 👤 Nombre | 🎭 Rol |
 |-----------|-----------------------------------------------|
-| **Camilo Cordoba** | Scrum Master, Backend Developer y Arquitecto de Software |
-| **Danna Mendoza** | Administrador del Repositorio, Frontend Developer y QA Tester |
+| **Camilo Cordoba** | Scrum Master y Backend Developer |
+| **Danna Mendoza** | Administrador del Repositorio y Frontend Developer |
+| **Alejandro Osorno** | Arquitecto de Software y QA Tester |
 
 📢 **Para más información, consulta nuestra documentación detallada.**  
 
