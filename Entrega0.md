@@ -24,16 +24,14 @@ A continuación, se presenta la distribución de roles y responsabilidades del e
 |------------------------|---------------------------|-----------------------------|---------------------|
 | **[Camilo Cordoba Bedoya]**        | [ccordobab@eafit.edu.co]   | **Scrum Master**            | Facilita el proceso ágil, elimina impedimentos y asegura el cumplimiento de Scrum. |
 |                        |                           | **Desarrollador Backend**   | Encargado de la lógica del negocio, base de datos y servicios del sistema. |
-|                        |                           | **Arquitecto de Software** | Responsable del control de versiones y buenas prácticas en el código. |
 | **[Danna Carolina Mendoza Burgos]**      | [dcmendozab@eafit.edu.co]   | **Administrador de Repositorio**  | Diseña la estructura del software y define la arquitectura tecnológica del sistema. |
 |                        |                           | **Desarrollador Frontend**  | Diseña y desarrolla la interfaz de usuario del sistema. |
+| **[Juan Alejandro Osorno Bustamante]**        | [jaosornob@eafit.edu.co]   | **Arquitecto de Software** | Responsable del control de versiones y buenas prácticas en el código. |
 |                        |                           | **QA Tester**               | Asegura la calidad del software mediante pruebas y validaciones. |
 | **Product Owner**      | [product.owner@ejemplo.com] | **Product Owner**           | Define y prioriza las características del producto basándose en las necesidades del usuario. |
 
 #### **Explicación de la Distribución**
-Dado que el equipo es pequeño (solo dos integrantes), cada persona asume múltiples roles para abarcar todas las responsabilidades necesarias en un proyecto **Scrum**. Se ha agregado un **Product Owner** como una entidad separada para enfocarse en la definición del producto, mientras que el equipo técnico se encarga del desarrollo y la arquitectura del sistema.  
-
-Esta estructura permite que el equipo mantenga un flujo de trabajo organizado y alineado con las metodologías ágiles.
+Dado que el equipo es pequeño (solo tres integrantes), cada persona asume múltiples roles para abarcar todas las responsabilidades necesarias en un proyecto **Scrum**. Se ha agregado un **Product Owner** como una entidad separada para enfocarse en la definición del producto, mientras que el equipo técnico se encarga del desarrollo y la arquitectura del sistema.  
 
 
 ### 1.3 Público Objetivo y Contexto
@@ -232,12 +230,6 @@ A continuación, se presentan los requisitos funcionales estructurados en **hist
 
 ### Evidencias de la Elicitación de Requerimientos  
 
-Para respaldar el proceso de recopilación de requerimientos, se adjuntan las siguientes evidencias:  
-
-1. **Notas de reuniones con administradores y propietarios** _(Archivo adjunto: reuniones.pdf)_.  
-2. **Resultados de encuestas a residentes y empleados** _(Archivo adjunto: encuestas.xlsx)_.  
-3. **Análisis de documentos utilizados en la administración actual** _(Archivo adjunto: formatos_actuales.pdf)_.  
-4. **Casos de uso y diagramas de requerimientos** _(Archivo adjunto: casos_de_uso.png)_.  
 
 ### 2.2 Exploración de antecedentes
 
