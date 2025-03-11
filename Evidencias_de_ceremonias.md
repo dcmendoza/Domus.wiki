@@ -18,8 +18,8 @@ Se realizaron reuniones semanales para revisar avances, asignar historias de usu
 ## **📄 Actas de Reunión**  
 
 ### **Semana 1 - Distribución de Historias de Usuario**  
-📅 **Fecha:** 12 de Febrero  
-🕒 **Hora:** 10:00 AM  
+📅 **Fecha:** 15 de Febrero  
+🕒 **Hora:** 2:00 PM  
 📍 **Ubicación:** Reunión Virtual  
 👥 **Asistentes:**  
 - Juan - Desarrollador Frontend  
@@ -48,14 +48,14 @@ Se realizaron reuniones semanales para revisar avances, asignar historias de usu
 | Aprobar o rechazar reservas de áreas comunes | Reservas | Juan | 5 |
 
 📸 **Evidencias:**  
-- 📷 [Capturas de la reunión](URL_DE_IMAGEN)  
-- 🎥 [Grabación de la reunión](URL_DEL_VIDEO)  
+- 📷 
+![image](https://github.com/user-attachments/assets/d7786746-9a98-493c-a565-29c53cf8ae6f)
 
 ---
 
 ### **Semana 2 - Seguimiento de Avances y Bloqueos**  
 📅 **Fecha:** 19 de Febrero  
-🕒 **Hora:** 10:00 AM  
+🕒 **Hora:** 10:30 AM  
 📍 **Ubicación:** Reunión Virtual  
 👥 **Asistentes:** Todos los miembros del equipo  
 
@@ -81,14 +81,14 @@ Se realizaron reuniones semanales para revisar avances, asignar historias de usu
 | Aprobar o rechazar reservas de áreas comunes | Juan | Pendiente | Ninguno |
 
 📸 **Evidencias:**  
-- 📷 [Capturas de la reunión](URL_DE_IMAGEN)  
-- 🎥 [Grabación de la reunión](URL_DEL_VIDEO)  
+- 📷 
+![Captura de pantalla 2025-03-11 135114](https://github.com/user-attachments/assets/48f999f5-98c7-4273-993f-b9ddecc66360) 
 
 ---
 
 ### **Semana 3 - Revisión del Sprint y Ajustes Finales**  
 📅 **Fecha:** 26 de Febrero  
-🕒 **Hora:** 10:00 AM  
+🕒 **Hora:** 1:00 PM  
 📍 **Ubicación:** Reunión Virtual  
 👥 **Asistentes:** Todos los miembros del equipo  
 
@@ -114,15 +114,15 @@ Se realizaron reuniones semanales para revisar avances, asignar historias de usu
 | Aprobar o rechazar reservas de áreas comunes | Juan | En desarrollo |
 
 📸 **Evidencias:**  
-- 📷 [Capturas de la reunión](URL_DE_IMAGEN)  
-- 🎥 [Grabación de la reunión](URL_DEL_VIDEO)  
+- 📷 
+![Captura de pantalla 2025-03-11 135153](https://github.com/user-attachments/assets/4f8b07c1-296d-4b5f-bf3b-863ce165d47d)
 
 ---
 
 ### **Semana 4 - Cierre del Sprint y Retrospectiva**  
-📅 **Fecha:** 4 de Marzo  
+📅 **Fecha:** 9 de Marzo  
 🕒 **Hora:** 10:00 AM  
-📍 **Ubicación:** Reunión Virtual  
+📍 **Ubicación:** Reunión Presencial  
 👥 **Asistentes:** Todos los miembros del equipo  
 
 ### **📌 Puntos Tratados**  
@@ -136,8 +136,8 @@ Se realizaron reuniones semanales para revisar avances, asignar historias de usu
 - Se optimizaron procesos de prueba y revisión de código.  
 
 📸 **Evidencias:**  
-- 📷 [Capturas de la reunión](URL_DE_IMAGEN)  
-- 🎥 [Grabación de la reunión](URL_DEL_VIDEO)  
+- 📷 
+![Imagen de WhatsApp 2025-03-11 a las 13 58 48_9c935105](https://github.com/user-attachments/assets/ba2c5ac1-6a37-4175-a9ef-36eb33788996)
 
 ---
 
