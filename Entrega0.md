@@ -28,10 +28,9 @@ A continuación, se presenta la distribución de roles y responsabilidades del e
 |                        |                           | **Desarrollador Frontend**  | Diseña y desarrolla la interfaz de usuario del sistema. |
 | **[Juan Alejandro Osorno Bustamante]**        | [jaosornob@eafit.edu.co]   | **Arquitecto de Software** | Responsable del control de versiones y buenas prácticas en el código. |
 |                        |                           | **QA Tester**               | Asegura la calidad del software mediante pruebas y validaciones. |
-| **Product Owner**      | [product.owner@ejemplo.com] | **Product Owner**           | Define y prioriza las características del producto basándose en las necesidades del usuario. |
 
 #### **Explicación de la Distribución**
-Dado que el equipo es pequeño (solo tres integrantes), cada persona asume múltiples roles para abarcar todas las responsabilidades necesarias en un proyecto **Scrum**. Se ha agregado un **Product Owner** como una entidad separada para enfocarse en la definición del producto, mientras que el equipo técnico se encarga del desarrollo y la arquitectura del sistema.  
+Dado que el equipo es pequeño (solo tres integrantes), cada persona asume múltiples roles para abarcar todas las responsabilidades necesarias en un proyecto **Scrum**.
 
 
 ### 1.3 Público Objetivo y Contexto
