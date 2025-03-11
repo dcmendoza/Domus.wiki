@@ -59,9 +59,9 @@ El sistema interactuará con diferentes plataformas y dispositivos para garantiz
 - **Dispositivos Móviles:** Smartphones y tablets utilizados por residentes y personal del conjunto.
 - **Computadoras de Administración:** Equipos utilizados por el administrador del conjunto.
 
-##### **Diagrama de Contexto** para la solucion anterior que iba a ser con flutter, ahora ya se cambio por que vamos a implementar Odoo.
+##### **Diagrama de Contexto** 
 
-![Imagen de WhatsApp 2025-02-10 a las 22 11 21_380a0757](https://github.com/user-attachments/assets/0b087d55-b163-487e-a989-50b1b751b424)
+![image](https://github.com/user-attachments/assets/6b8faefc-fc68-4e7f-ad49-69e93fc50500)
 
 ### 1.4 Descripción del Proceso de Interacción
 
