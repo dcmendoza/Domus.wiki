@@ -3,6 +3,7 @@
 - [🏠 Home](./Home)
 - [📦 Entrega 0](./Entrega0)
 - [📦 Plan de Negocio](./Plan_de_negocio)
+- [📦 Identidad de Marca](./Identidad_de_marca)
 - [📌 Backlog](https://github.com/users/dcmendoza/projects/11)
 
 ---
