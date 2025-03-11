@@ -294,7 +294,7 @@ El **User Story Mapping** del sistema ha sido diseñado para organizar visualmen
 - **Funcionalidades dentro de cada categoría** (Ejemplo: Registro, Inicio de sesión, Reservas de áreas comunes).
 - **Historias de usuario específicas** organizadas por prioridad.
 
-![image](https://github.com/user-attachments/assets/ecf53801-84d3-4056-82ef-26b51e1ee5cd)
+![image](https://github.com/user-attachments/assets/81aeb929-2a75-40a9-bd6c-9a1db1dd87e0)
 
 ---
 
