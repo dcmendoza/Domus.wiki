@@ -1,4 +1,5 @@
 # Plan de negocio
+
 ---
 ## Resumen ejecutivo
 
@@ -122,29 +123,86 @@ Nuestra plataforma se diferencia por su **accesibilidad, automatización y flexi
 ---
 ## Implementación
 
+### Cronograma
+La implementación del sistema **Domus** sigue una planificación en tres sprints, priorizando funcionalidades esenciales para el **MVP** y asegurando una entrega incremental del producto.  
+
+| **Fase**       | **Periodo**          | **Objetivo** |
+|---------------|----------------------|--------------|
+| **Sprint 1**  | Febrero 12 - Marzo 12 | Desarrollo de la base del sistema con funciones esenciales. |
+| **Sprint 2**  | Marzo 13 - Abril 23   | Adición de funcionalidades complementarias y mejoras. |
+| **Sprint 3**  | Abril 24 - Mayo 14    | Finalización del MVP con reportes y gestión financiera. |
+
+### Hitos Clave 
+
+1. **Finalización del Sprint 1** (Marzo 12)  
+   - Implementación de módulos base: mantenimiento, usuarios y reservas.  
+   - Primera prueba interna y retroalimentación inicial.  
+
+2. **Finalización del Sprint 2** (Abril 23)  
+   - Incorporación de funcionalidades complementarias como notificaciones en tiempo real, recuperación de contraseña y gestión de permisos.  
+   - Pruebas con usuarios piloto en conjuntos residenciales.  
+
+3. **Finalización del Sprint 3** (Mayo 14)  
+   - Desarrollo de módulo financiero y generación de reportes.  
+   - Pruebas finales y optimización del sistema.  
+   - Preparación para lanzamiento oficial.  
+
+### Recursos Necesarios  
+
+#### **1. Recursos Humanos**  
+- **Desarrolladores:** Implementación de funcionalidades y corrección de errores.  
+- **Diseñadores UX/UI:** Optimización de la interfaz y experiencia de usuario.  
+- **Testers:** Pruebas funcionales y de usabilidad.  
+- **Administradores Piloto:** Evaluación del sistema en ambientes reales.  
+
+#### **2. Tecnológicos**  
+- **Odoo Community Edition:** Base del sistema.  
+- **Servidores en la nube:** Hosting y almacenamiento de datos.  
+- **Herramientas de desarrollo:** GitHub, Docker, PostgreSQL.    
 
 ---
 ## Riesgos y Contingencias
 
--Riesgos Técnicos:
-*  Dependencia de Odoo Community Edition
-Riesgo: Odoo Community Edition es gratuito, pero tiene limitaciones en comparación con la versión Enterprise, lo que podría requerir desarrollo adicional para funcionalidades avanzadas.
-Mitigación: Evaluar desde el inicio qué módulos gratuitos cumplen con nuestras necesidades y desarrollar módulos personalizados solo si es estrictamente necesario.
-* Escalabilidad y Rendimiento
-Riesgo: Un crecimiento en el número de usuarios podría generar problemas de rendimiento en un entorno local.
-Mitigación: Considerar la migración a un servidor en la nube (AWS, DigitalOcean, etc.) cuando la base de usuarios aumente.
+### Análisis de Riesgos 
+En la implementación de **Domus**, se han identificado posibles riesgos en diversas áreas del proyecto. A continuación, se presentan los principales riesgos clasificados por su impacto y probabilidad:  
 
--Riesgos de Seguridad
-* Fugas o Pérdida de Información Sensible
-Riesgo: Como el sistema manejará datos financieros y administrativos, es crítico evitar filtraciones.
-Mitigación: Implementar backups automatizados y cifrado en la base de datos.
+| **Riesgo** | **Descripción** | **Impacto** | **Probabilidad** |
+|-----------|---------------|------------|----------------|
+| **Fallas técnicas** | Errores en el sistema, fallos de compatibilidad o problemas en la infraestructura. | Alto | Medio |
+| **Falta de adopción por parte de los administradores** | Resistencia al cambio y dificultades en la adopción del sistema. | Alto | Medio |
+| **Problemas de seguridad y privacidad** | Posibles vulnerabilidades que afecten la integridad de los datos. | Alto | Bajo |
+| **Retrasos en el desarrollo** | Problemas en la planificación, retrasos en entregas o cambios en los requerimientos. | Medio | Medio |
+| **Competencia en el mercado** | Aparición de soluciones más avanzadas o económicas. | Medio | Alto |
+| **Problemas financieros** | Falta de recursos para completar el desarrollo o mantener servidores. | Alto | Bajo |
 
--Riesgos Operativos y de Negocio
-* Rechazo por Parte de los Usuarios Finales
-Riesgo: Los administradores de conjuntos residenciales pueden estar acostumbrados a métodos manuales y resistirse a la adopción del sistema.
-Mitigación: Realizar capacitaciones y ofrecer soporte técnico en la etapa de implementación.
+### Estrategias de Contingencia
+Para mitigar los riesgos identificados, se han definido las siguientes estrategias:  
 
--Estrategia de Respuesta ante Contingencias
-* Respaldo de Datos: Implementar copias de seguridad diarias de la base de datos en caso de fallos críticos.
-* Migración a la Nube: Evaluar opciones de servidores en la nube cuando la demanda de usuarios crezca.
-* Soporte Técnico: Contar con un equipo de respuesta rápida ante incidencias reportadas por los usuarios.
+1. **Fallas técnicas:**  
+   - Implementar pruebas automatizadas y control de calidad continuo.  
+   - Monitoreo activo del sistema y rápida respuesta a fallos críticos.  
+
+2. **Falta de adopción por parte de los administradores:**  
+   - Capacitación y soporte personalizado para administradores.  
+   - Desarrollo de una interfaz intuitiva y sencilla de usar.  
+   - Programas de incentivos para la adopción temprana.  
+
+3. **Problemas de seguridad y privacidad:**  
+   - Implementación de cifrado de datos y protocolos de seguridad.  
+   - Auditorías de seguridad periódicas y cumplimiento de normativas.  
+
+4. **Retrasos en el desarrollo:**  
+   - Planificación realista con márgenes de tiempo para ajustes.  
+   - Seguimiento semanal del avance con metodologías ágiles.  
+   - Reasignación de tareas en caso de bloqueos en el equipo.  
+
+5. **Competencia en el mercado:**  
+   - Innovación constante y mejora de funcionalidades según la retroalimentación de usuarios.  
+   - Estrategias de diferenciación enfocadas en personalización y precios accesibles.  
+
+6. **Problemas financieros:**  
+   - Optimización de costos operativos y búsqueda de inversores.  
+   - Modelo de negocio escalable que permita ingresos recurrentes.  
+
+---
+
