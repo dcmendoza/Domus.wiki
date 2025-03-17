@@ -1,4 +1,4 @@
-# 📚 **Wiki Navigation**
+# 📚 **Wiki**
 
 - [🏠 Home](./Home)
 - [📦 Entrega 0](./Entrega0)
@@ -10,13 +10,14 @@
 
 ---
 
-💡 **Quick Links**  
-- [Project Repository](https://github.com/dcmendoza/Domus)  
+💡 **Links**  
+- [Repositorio del Proyecto](https://github.com/dcmendoza/Domus)  
 
 ---
 
-🔗 **External Resources**  
-- [Flutter Documentation](https://docs.flutter.dev/)  
-- [Dart Official Docs](https://dart.dev/guides)   
+🔗 **Recursos Externos**  
+- [Documentación de Flutter](https://docs.flutter.dev/)  
+- [Documentación de Dart](https://dart.dev/guides)
+- [Documentación de Odoo](https://www.odoo.com/documentation/17.0/es/)
 
 ***  
