@@ -205,4 +205,80 @@ Para mitigar los riesgos identificados, se han definido las siguientes estrategi
    - Modelo de negocio escalable que permita ingresos recurrentes.  
 
 ---
+## Estrategia de Marketing y Ventas
+Para posicionar Domus como la solución ideal en la administración de conjuntos residenciales, se plantea una estrategia de marketing enfocada en tres pilares: presencia digital, ventas directas y alianzas estratégicas.
+
+1. **Presencia Digital:**  
+   - Redes Sociales: Creación y gestión de perfiles en Facebook, Instagram y LinkedIn, dirigidos a administradores, consejos de administración y propietarios donde se publicará contenido educativo sobre administración eficiente, seguridad digital y ejemplos reales del uso de Domus.
+   - Publicidad Digital: Inversión mensual en anuncios geolocalizados dirigidos a personas con intereses en propiedad horizontal, administración de edificios y tecnología para conjuntos.
+
+2. **Venta Directa:**  
+   - Visitas a conjuntos residenciales: Se contactará a conjuntos en Medellín y el Valle de Aburrá para ofrecer demostraciones personalizadas, mostrando cómo Domus puede mejorar su gestión.
+   - Pruebas gratuitas: Se ofrecerá una versión demo de 30 días para que los administradores puedan probar la plataforma antes de contratar el servicio completo.
+
+3. **Alianzas Estratégicas:**  
+   - Convenios con inmobiliarias y constructoras: Se buscarán alianzas con empresas que ya administran o construyen conjuntos para integrar Domus como parte de sus servicios.
+
+---
+## Finanzas
+
+
+### Presupuesto pre-operación
+
+Este presupuesto contempla los costos necesarios para desarrollar y lanzar el sistema de administración de conjuntos residenciales **Domus**. Las fuentes de financiamiento se dividen entre aportes del equipo emprendedor y posibles fuentes externas (becas, convocatorias, etc.).
+
+| **Rubros**                                      | **Propio (equipo emprendedor)** | **Otras fuentes**           | **Total**       |
+|------------------------------------------------|----------------------------------|------------------------------|------------------|
+|  Personal (Desarrolladores, diseñador UI/UX)  | $5.000.000                       | $5.000.000                   | **$10.000.000**  |
+|  Equipos (Laptop, router, servidor local)     | $3.000.000                       | -                            | **$3.000.000**   |
+|  Software (Licencias, herramientas, hosting)   | $1.200.000                       | -                            | **$1.200.000**   |
+|  Materiales (papelería, tarjetas de presentación) | $300.000                     | -                            | **$300.000**     |
+|  Salidas de campo (visitas a unidades residenciales) | $500.000                   | -                            | **$500.000**     |
+|  Material bibliográfico (libros, referencias técnicas) | $200.000                   | -                            | **$200.000**     |
+|  Publicaciones, patentes o registro de software | -                             | -                            | **$0**           |
+|  Servicios técnicos (consultoría, diseño gráfico) | $1.500.000                  | -                            | **$1.500.000**   |
+|  Viajes (transporte para reuniones o eventos)  | $300.000                         | -                            | **$300.000**     |
+| **TOTAL**                                       | **$12.000.000**                 | **$5.800.000**               | **$17.800.000**  |
+
+---
+
+### Presupuesto de la Operación
+
+
+#### Costos Fijos (Mensuales)
+
+Estos costos se mantienen constantes, independientemente del número de clientes atendidos.
+
+| **Rubro**                           | **Valor mensual (COP)** |
+|------------------------------------|--------------------------|
+| Sueldo de desarrollador backend    | $2.000.000               |
+| Sueldo de desarrollador frontend   | $2.000.000               |
+| Soporte y mantenimiento técnico    | $1.000.000               |
+| Hosting (servidor VPS, base de datos) | $600.000              |
+| Dominio y servicios asociados      | $100.000                 |
+| Internet y servicios generales     | $300.000                 |
+| Licencias de software o APIs       | $500.000                 |
+| **Total mensual**                  | **$6.500.000**           |
+
+---
+
+#### Costos Variables (por cliente)
+
+Estos costos dependen directamente del número de clientes activos en el sistema.
+
+| **Rubro**                                        | **Valor por cliente (COP)** |
+|-------------------------------------------------|------------------------------|
+| Consumo de servidor por cliente                 | $500                         |
+| Soporte personalizado o incidencias             | $10.000                      |
+| Notificaciones por correo / push                | $200                         |
+| Costos administrativos por cliente              | $300                         |
+| **Total por cliente**                           | **$2.000**                   |
+
+---
+
+
+
+
+
+
 
