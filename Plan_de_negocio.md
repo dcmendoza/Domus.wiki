@@ -276,6 +276,21 @@ Estos costos dependen directamente del número de clientes activos en el sistema
 
 ---
 
+### Proyección en el primer año de operación:
+
+| Mes              | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 |
+|------------------|----|----|----|----|----|----|----|----|----|----|----|----|
+| Clientes         | 2  | 4  | 6  | 8  | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 |
+| Ingresos (COP)   |200k|400k|600k|800k|1M |1.2M|1.4M|1.6M|1.8M|2M |2.2M|2.4M|
+| Egresos (COP)    |6.504M|6.508M|6.512M|6.516M|6.520M|6.524M|6.528M|6.532M|6.536M|6.540M|6.544M|6.548M|
+| Total (COP)      |-6.304M|-6.108M|-5.912M|-5.716M|-5.520M|-5.324M|-5.128M|-4.932M|-4.736M|-4.540M|-4.344M|-4.148M|
+
+### Balance y punto de equilibrio
+
+No se alcanza el punto de equilibrio en el primer año,Para alcanzarlo, los ingresos mensuales deberían superar los 6.500.000 COP aproximadamente.
+Necesitarías al menos 65 clientes activos mensuales para llegar al punto de equilibrio bajo este modelo (suponiendo 100.000 COP por cliente).
+
+<img width="645" alt="image" src="https://github.com/user-attachments/assets/7a10020b-3fbe-489b-ba6f-3201a3afe936" />
 
 
 
