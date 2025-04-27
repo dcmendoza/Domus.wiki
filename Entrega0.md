@@ -50,9 +50,9 @@ El sistema está diseñado para facilitar la gestión de conjuntos residenciales
 El sistema interactuará con diferentes plataformas y dispositivos para garantizar su funcionamiento óptimo:
 
 ##### **Software**
-- **Backend:** Desarrollado en Odoo
-- **Frontend:** Aplicación móvil desarrollada con Odoo y personalizables con PHP.
-- **Base de Datos:** Uso de PostgreSQL debido a su integracion con Odoo.
+- **Backend:** Django
+- **Frontend:** Flutter.
+- **Base de Datos:** MariaDB.
 - **Sistema de Pagos Electrónicos:** Integración con **PSE** para permitir pagos electrónicos directos desde cuentas bancarias.
 
 ##### **Hardware**
