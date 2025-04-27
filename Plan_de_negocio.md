@@ -293,7 +293,89 @@ Necesitarías al menos 65 clientes activos mensuales para llegar al punto de equ
 <img width="645" alt="image" src="https://github.com/user-attachments/assets/7a10020b-3fbe-489b-ba6f-3201a3afe936" />
 
 
+---
 
+## Protocolo Pruebas de Usabilidad
+
+### 1. Objetivo
+Evaluar la facilidad de uso, comprensión y satisfacción de los usuarios finales (administradores de conjuntos residenciales) al interactuar con la plataforma Domus.
+Identificar problemas de navegación, comprensión de funciones y percepción general de la herramienta.
+
+### 2. Usuarios Participantes
+Perfil: Administradores de conjuntos residenciales, miembros de juntas de acción comunal, y encargados de la gestión administrativa de propiedades.
+
+Cantidad: 5 a 8 usuarios finales.
+
+Criterios:
+
+Experiencia básica o media en el uso de plataformas web o móviles.
+
+Rol activo en la administración de propiedades.
+
+### 3. Escenario de prueba
+Los usuarios serán invitados a utilizar una versión funcional (o prototipo interactivo) de Domus, simulando tareas reales de su día a día.
+
+### 4. Tareas principales a evaluar
+Registro e inicio de sesión.
+
+Agregar un mantenimiento programado.
+
+Consultar el historial de mantenimientos.
+
+Enviar una notificación a residentes.
+
+Visualizar el resumen financiero mensual.
+
+Registrar un nuevo empleado en el sistema.
+
+### 5. Metodología
+Tipo de prueba: Observación directa (presencial o remota) + encuesta posterior.
+
+Método de evaluación:
+
+Éxito o fallo en la tarea.
+
+Tiempo de ejecución de cada tarea.
+
+Número de errores cometidos.
+
+Nivel de satisfacción por tarea (escala de 1 a 5).
+
+Duración estimada: 30 a 45 minutos por usuario.
+
+Instrumentos de recolección:
+
+Registro de observaciones.
+
+Cuestionario de satisfacción final (tipo SUS – System Usability Scale).
+
+### 6. Criterios de éxito
+Al menos el 80% de los usuarios deben completar las tareas sin ayuda significativa.
+
+Satisfacción promedio mayor o igual a 4 en escala de 5.
+
+### 7. Recursos necesarios
+Dispositivo (computador, tablet o celular) con acceso a Domus.
+
+Entorno de prueba configurado (versión funcional o prototipo).
+
+Moderador y observador.
+
+Formato de observación y cuestionario de satisfacción.
+
+### 8. Cronograma
+Semana 1: Selección de usuarios y configuración del entorno de prueba.
+
+Semana 2: Ejecución de pruebas.
+
+Semana 3: Análisis de resultados y recomendaciones de mejora.
+
+### 9. Resultados Esperados
+Detectar problemas de navegación, diseño o flujo de trabajo.
+
+Validar que el sistema es comprensible, accesible y agradable para el usuario objetivo.
+
+Recoger recomendaciones directas para mejorar la experiencia de usuario en futuras versiones.
 
 
 
