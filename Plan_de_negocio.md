@@ -322,9 +322,7 @@ Agregar un mantenimiento programado.
 
 Consultar el historial de mantenimientos.
 
-Enviar una notificación a residentes.
-
-Visualizar el resumen financiero mensual.
+Programar un mantenimienot
 
 Registrar un nuevo empleado en el sistema.
 
@@ -347,7 +345,7 @@ Instrumentos de recolección:
 
 Registro de observaciones.
 
-Cuestionario de satisfacción final (tipo SUS – System Usability Scale).
+Cuestionario de satisfacción final.
 
 ### 6. Criterios de éxito
 Al menos el 80% de los usuarios deben completar las tareas sin ayuda significativa.
@@ -364,11 +362,11 @@ Moderador y observador.
 Formato de observación y cuestionario de satisfacción.
 
 ### 8. Cronograma
-Semana 1: Selección de usuarios y configuración del entorno de prueba.
+momento 1: Selección de usuarios y configuración del entorno de prueba.
 
-Semana 2: Ejecución de pruebas.
+momento 2: Ejecución de pruebas.
 
-Semana 3: Análisis de resultados y recomendaciones de mejora.
+momento 3: Análisis de resultados y recomendaciones de mejora.
 
 ### 9. Resultados Esperados
 Detectar problemas de navegación, diseño o flujo de trabajo.
