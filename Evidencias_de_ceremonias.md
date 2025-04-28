@@ -65,6 +65,8 @@ El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y
 | Recibir confirmación de reserva por correo | Reservas | Juan | 3 |
 
 📸 **Evidencias:**  
+![Imagen de WhatsApp 2025-04-28 a las 00 17 53_6f4d61a3](https://github.com/user-attachments/assets/7a359084-372d-485c-8311-ba489594b3b6)
+
 ---
 
 ### Semana 2 - Seguimiento de Avances Iniciales
@@ -94,6 +96,7 @@ El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y
 | Chatear con la administración | Danna | En progreso | Ninguno |
 
 📸 **Evidencias:**  
+![Imagen de WhatsApp 2025-04-28 a las 00 12 00_d7fc72e7](https://github.com/user-attachments/assets/778b5d33-efe0-4c66-9ffc-61b83f205055)
 
 ---
 
@@ -126,6 +129,7 @@ El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y
 | Aprobar o rechazar reservas de áreas comunes | Danna | Completado |
 
 📸 **Evidencias:**  
+![Imagen de WhatsApp 2025-04-28 a las 00 19 47_2d649c03](https://github.com/user-attachments/assets/b7f09b47-dfb2-4f65-b861-d87de3d96c35)
 
 ---
 
@@ -169,5 +173,6 @@ El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y
 - Se identificaron mejoras en la definición de dependencias y pruebas.
 
 📸 **Evidencias:**  
+![Imagen de WhatsApp 2025-04-28 a las 00 06 46_ce9d041d](https://github.com/user-attachments/assets/0ed86f55-0324-455d-a498-4b56e1136844)
 
 ---
