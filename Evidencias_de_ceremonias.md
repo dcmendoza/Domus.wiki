@@ -31,8 +31,7 @@ El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y
 👥 **Asistentes:**  
 - Juan - Desarrollador Frontend  
 - Danna - Desarrolladora Backend  
-- Camilo - Scrum Master  
-- Alejandro - Desarrollador Backend  
+- Camilo - Scrum Master   
 
 ### 📌 Puntos Tratados
 1. Revisión de todas las historias de usuario planeadas en Sprint 1 y Sprint 2.
