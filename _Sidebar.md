@@ -6,6 +6,7 @@
 - [🆔 Identidad de Marca](./Identidad_de_marca)
 - [🧩 Prototipo Interactivo](./prototipo)
 - [🤝 Evidencias de Ceremonias](./Evidencias_de_ceremonias)
+- [👤 Protocolo de Pruebas de Usabilidad](./Protocolo_Pruebas_de_Usabilidad)
 - [📌 Backlog](https://github.com/users/dcmendoza/projects/11)
 
 ---
