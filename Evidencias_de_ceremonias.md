@@ -1,146 +1,173 @@
-# 📌 Ceremonias del Sprint 1 - Domus  
+# 📌 Ceremonias del Sprint 2 - Domus
 
-**📅 Fechas del Sprint:** 12 de Febrero - 12 de Marzo  
-**🎯 Objetivo:** Implementar la base del sistema.  
-
-## **📅 Calendario de Ceremonias**  
-Se realizaron reuniones semanales para revisar avances, asignar historias de usuario y resolver bloqueos.  
-
-| **Semana** | **Fecha de Reunión** | **Tema Principal** | **Responsable** |
-|------------|-----------------|-----------------|---------------|
-| Semana 1  | Febrero 12      | Distribución de historias de usuario | Scrum Master (Camilo) |
-| Semana 2  | Febrero 19      | Seguimiento de avances y bloqueos | Scrum Master (Camilo) |
-| Semana 3  | Febrero 26      | Revisión del Sprint y ajustes finales | Scrum Master (Camilo) |
-| Semana 4  | Marzo 04        | Cierre del Sprint y retrospectiva | Scrum Master (Camilo) |
+**📅 Fechas del Sprint:** 13 de Marzo - 23 de Abril  
+**🎯 Objetivo:** Comenzar el desarrollo e implementación de las funcionalidades del sistema Domus.
 
 ---
 
-## **📄 Actas de Reunión**  
+## 📅 Calendario de Ceremonias
 
-### **Semana 1 - Distribución de Historias de Usuario**  
-📅 **Fecha:** 15 de Febrero  
+Se realizaron reuniones semanales para planificar, revisar avances, gestionar bloqueos y reorganizar el trabajo.  
+El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y Sprint 2, ya que el proyecto arrancó su desarrollo efectivo en esta etapa.
+
+| **Semana** | **Fecha de Reunión** | **Tema Principal** | **Responsable** |
+|------------|----------------------|--------------------|-----------------|
+| Semana 1  | Marzo 13             | Asignación inicial de historias y planificación | Scrum Master (Camilo) |
+| Semana 2  | Marzo 20             | Seguimiento de avances iniciales | Scrum Master (Camilo) |
+| Semana 3  | Marzo 27             | Revisión de progreso y desbloqueos | Scrum Master (Camilo) |
+| Semana 4  | Abril 03             | Organización de tareas pendientes | Scrum Master (Camilo) |
+| Semana 5  | Abril 10             | Priorización de historias en progreso | Scrum Master (Camilo) |
+| Semana 6  | Abril 17             | Revisión final, cierre de Sprint y retrospectiva | Scrum Master (Camilo) |
+
+---
+
+## 📄 Actas de Reunión
+
+### Semana 1 - Asignación Inicial de Historias
+
+📅 **Fecha:** 13 de Marzo  
 🕒 **Hora:** 2:00 PM  
 📍 **Ubicación:** Reunión Virtual  
 👥 **Asistentes:**  
 - Juan - Desarrollador Frontend  
 - Danna - Desarrolladora Backend  
 - Camilo - Scrum Master  
+- Alejandro - Desarrollador Backend  
 
-### **📌 Puntos Tratados**  
-1. Revisión de historias de usuario a desarrollar.  
-2. Asignación de tareas y estimación de esfuerzo.  
-3. Definición de prioridades y primeros objetivos a completar.  
+### 📌 Puntos Tratados
+1. Revisión de todas las historias de usuario planeadas en Sprint 1 y Sprint 2.
+2. Confirmación de que el proyecto comenzaba su ejecución real en Sprint 2.
+3. Asignación de tareas basadas en especialidades y disponibilidad.
+4. Priorización de funcionalidades básicas para la plataforma.
 
-### **📜 Asignación de Historias de Usuario**  
+### 📜 Asignación de Historias de Usuario
 
 | **Historia de Usuario** | **Épica** | **Responsable** | **Estimación (SP)** |
-|------------------------|-----------|----------------|-----------------|
+|--------------------------|-----------|-----------------|---------------------|
 | Registrar mantenimientos programados | Mantenimiento | Juan | 5 |
 | Registrar en el sistema con credenciales | Usuarios | Danna | 3 |
-| Registrar horarios de trabajo del personal | Mantenimiento | Juan | 5 |
-| Enviar quejas y reclamos a la administración | Quejas | Juan | 4 |
-| Enviar comunicados masivos a residentes | Notificaciones | Danna | 4 |
-| Gestionar roles y permisos de usuarios | Usuarios | Danna | 5 |
-| Asignar responsables a tareas de mantenimiento | Mantenimiento | Juan | 4 |
-| Gestionar y dar respuesta a quejas | Quejas | Danna | 5 |
-| Chatear con la administración | Notificaciones | Juan | 6 |
-| Reservar áreas comunes | Reservas | Danna | 5 |
-| Aprobar o rechazar reservas de áreas comunes | Reservas | Juan | 5 |
+| Registrar horarios de trabajo del personal | Mantenimiento | Camilo | 5 |
+| Enviar quejas y reclamos a la administración | Quejas | Camilo | 4 |
+| Enviar comunicados masivos a residentes | Notificaciones | Camilo | 4 |
+| Gestionar roles y permisos de usuarios | Usuarios | Camilo | 5 |
+| Asignar responsables a tareas de mantenimiento | Mantenimiento | Danna | 4 |
+| Gestionar y dar respuesta a quejas | Quejas | Juan | 5 |
+| Chatear con la administración | Notificaciones | Danna | 6 |
+| Reservar áreas comunes | Reservas | Juan | 5 |
+| Aprobar o rechazar reservas de áreas comunes | Reservas | Danna | 5 |
+| Recibir notificaciones de mantenimientos pendientes | Mantenimiento | Juan | 3 |
+| Recuperar contraseña en caso de olvido | Usuarios | Danna | 2 |
+| Solicitar permisos e incapacidades como empleado | Mantenimiento | Camilo | 3 |
+| Recibir notificaciones sobre cambios en turnos | Mantenimiento | Alejandro | 3 |
+| Recibir notificaciones en tiempo real | Notificaciones | Danna | 5 |
+| Aprobar permisos e incapacidades del personal | Mantenimiento | Danna | 3 |
+| Hacer seguimiento al estado de quejas | Quejas | Camilo | 4 |
+| Recibir confirmación de reserva por correo | Reservas | Juan | 3 |
 
 📸 **Evidencias:**  
-- 📷 
-![image](https://github.com/user-attachments/assets/d7786746-9a98-493c-a565-29c53cf8ae6f)
-
 ---
 
-### **Semana 2 - Seguimiento de Avances y Bloqueos**  
-📅 **Fecha:** 19 de Febrero  
+### Semana 2 - Seguimiento de Avances Iniciales
+
+📅 **Fecha:** 20 de Marzo  
 🕒 **Hora:** 10:30 AM  
 📍 **Ubicación:** Reunión Virtual  
-👥 **Asistentes:** Todos los miembros del equipo  
+👥 **Asistentes:** Todo el equipo
 
-### **📌 Puntos Tratados**  
-1. Verificación del estado de cada historia de usuario.  
-2. Identificación de bloqueos o problemas técnicos.  
-3. Ajustes en la asignación de tareas si es necesario.  
+### 📌 Puntos Tratados
+1. Avances iniciales en historias fundamentales.
+2. Identificación de primeros bloqueos técnicos.
+3. Priorización de historias críticas para la plataforma base.
 
-### **✅ Avances Reportados**  
+### ✅ Avances Reportados
 
 | **Historia de Usuario** | **Responsable** | **Estado** | **Bloqueos** |
-|------------------------|----------------|------------|--------------|
+|--------------------------|-----------------|------------|--------------|
 | Registrar mantenimientos programados | Juan | En desarrollo | Ninguno |
 | Registrar en el sistema con credenciales | Danna | Completado | Ninguno |
-| Registrar horarios de trabajo del personal | Juan | En desarrollo | Falta API de backend |
-| Enviar quejas y reclamos a la administración | Juan | En revisión | Ninguno |
-| Enviar comunicados masivos a residentes | Danna | En desarrollo | Error en notificaciones |
-| Gestionar roles y permisos de usuarios | Danna | En desarrollo | Ninguno |
-| Asignar responsables a tareas de mantenimiento | Juan | Pendiente | Ninguno |
-| Gestionar y dar respuesta a quejas | Danna | Pendiente | Ninguno |
-| Chatear con la administración | Juan | Pendiente | Ninguno |
-| Reservar áreas comunes | Danna | Pendiente | Ninguno |
-| Aprobar o rechazar reservas de áreas comunes | Juan | Pendiente | Ninguno |
+| Registrar horarios de trabajo del personal | Camilo | En desarrollo | Ninguno |
+| Enviar quejas y reclamos a la administración | Camilo | En progreso | Ninguno |
+| Enviar comunicados masivos a residentes | Camilo | En progreso | Ninguno |
+| Gestionar roles y permisos de usuarios | Camilo | Completado | Ninguno |
+| Asignar responsables a tareas de mantenimiento | Danna | Completado | Ninguno |
+| Gestionar y dar respuesta a quejas | Juan | En progreso | Ninguno |
+| Chatear con la administración | Danna | En progreso | Ninguno |
 
 📸 **Evidencias:**  
-- 📷 
-![Captura de pantalla 2025-03-11 135114](https://github.com/user-attachments/assets/48f999f5-98c7-4273-993f-b9ddecc66360) 
 
 ---
 
-### **Semana 3 - Revisión del Sprint y Ajustes Finales**  
-📅 **Fecha:** 26 de Febrero  
+### Semana 3 - Revisión de Progreso y Ajustes
+
+📅 **Fecha:** 27 de Marzo  
 🕒 **Hora:** 1:00 PM  
 📍 **Ubicación:** Reunión Virtual  
-👥 **Asistentes:** Todos los miembros del equipo  
+👥 **Asistentes:** Todo el equipo
 
-### **📌 Puntos Tratados**  
-1. Revisión de historias completadas y en progreso.  
-2. Priorización de tareas restantes.  
-3. Definición de ajustes finales para el cierre del sprint.  
+### 📌 Puntos Tratados
+1. Revisión de historias completadas y en desarrollo.
+2. Identificación de bloqueos y estrategias para resolverlos.
+3. Reorganización de prioridades para historias críticas.
 
-### **✅ Estado del Sprint**  
+### ✅ Estado del Sprint
 
 | **Historia de Usuario** | **Responsable** | **Estado** |
-|------------------------|----------------|------------|
-| Registrar mantenimientos programados | Juan | Completado |
+|--------------------------|-----------------|------------|
+| Registrar mantenimientos programados | Juan | En progreso |
 | Registrar en el sistema con credenciales | Danna | Completado |
-| Registrar horarios de trabajo del personal | Juan | En revisión |
-| Enviar quejas y reclamos a la administración | Juan | Completado |
-| Enviar comunicados masivos a residentes | Danna | Completado |
-| Gestionar roles y permisos de usuarios | Danna | En revisión |
-| Asignar responsables a tareas de mantenimiento | Juan | En desarrollo |
-| Gestionar y dar respuesta a quejas | Danna | En desarrollo |
-| Chatear con la administración | Juan | En desarrollo |
-| Reservar áreas comunes | Danna | En desarrollo |
-| Aprobar o rechazar reservas de áreas comunes | Juan | En desarrollo |
+| Registrar horarios de trabajo del personal | Camilo | Completado |
+| Enviar quejas y reclamos a la administración | Camilo | En progreso |
+| Enviar comunicados masivos a residentes | Camilo | En progreso |
+| Gestionar roles y permisos de usuarios | Camilo | Completado |
+| Asignar responsables a tareas de mantenimiento | Danna | Completado |
+| Gestionar y dar respuesta a quejas | Juan | En progreso |
+| Chatear con la administración | Danna | En progreso |
+| Reservar áreas comunes | Juan | Completado |
+| Aprobar o rechazar reservas de áreas comunes | Danna | Completado |
 
 📸 **Evidencias:**  
-- 📷 
-![Captura de pantalla 2025-03-11 135153](https://github.com/user-attachments/assets/4f8b07c1-296d-4b5f-bf3b-863ce165d47d)
 
 ---
 
-### **Semana 4 - Cierre del Sprint y Retrospectiva**  
-📅 **Fecha:** 9 de Marzo  
+### Semana 4 - Priorización y Resolución de Historias Pendientes
+
+📅 **Fecha:** 3 de Abril  
 🕒 **Hora:** 10:00 AM  
-📍 **Ubicación:** Reunión Presencial  
-👥 **Asistentes:** Todos los miembros del equipo  
+📍 **Ubicación:** Reunión Virtual  
+👥 **Asistentes:** Todo el equipo
 
-### **📌 Puntos Tratados**  
-1. Revisión final de las historias de usuario.  
-2. Reflexión sobre qué funcionó bien y qué mejorar.  
-3. Planificación general del próximo sprint.  
-
-### **✅ Conclusiones del Sprint**  
-- Se completaron todas las historias de usuario.
-- Se identificaron mejoras en la comunicación entre frontend y backend.  
-- Se optimizaron procesos de prueba y revisión de código.  
+### 📌 Puntos Tratados
+1. Consolidar avances de historias en progreso.
+2. Planificación de últimas entregas para cierre de sprint.
 
 📸 **Evidencias:**  
-- 📷 
-![Imagen de WhatsApp 2025-03-11 a las 13 58 48_9c935105](https://github.com/user-attachments/assets/ba2c5ac1-6a37-4175-a9ef-36eb33788996)
+- ![Imagen Priorización](https://github.com/user-attachments/assets/...)
 
 ---
 
-## **📜 Conclusión del Sprint 1**
-El equipo logró avances significativos en la plataforma **Domus**, estableciendo una base funcional y mejorando la colaboración entre los miembros. Se detectaron áreas de mejora que serán abordadas en el Sprint 2.
+### Semana 6 - Cierre de Sprint y Retrospectiva
 
+📅 **Fecha:** 23 de Abril  
+🕒 **Hora:** 10:00 AM  
+📍 **Ubicación:** Reunión Virtual  
+👥 **Asistentes:** Todo el equipo
+
+### 📌 Puntos Tratados
+1. Revisión final de historias terminadas y en progreso.
+2. Reflexión sobre lecciones aprendidas en arranque de proyecto.
+3. Definición de próximos pasos para Sprint 3 (enfocado en facturación).
+
+---
+
+## 📜 Conclusiones del Sprint 2
+
+- Se logró iniciar el desarrollo efectivo del sistema **Domus**, completando historias fundamentales.
+- Historias de usuario de los Sprints 1 y 2 fueron ejecutadas de manera conjunta.
+- Se completaron 13 historias (51 SP).
+- Historias no finalizadas quedaron en progreso y serán retomadas en Sprint 3.
+- Se mejoró la comunicación entre equipo de frontend y backend.
+- Se identificaron mejoras en la definición de dependencias y pruebas.
+
+📸 **Evidencias:**  
+
+---
