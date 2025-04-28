@@ -61,7 +61,7 @@ El sistema interactuará con diferentes plataformas y dispositivos para garantiz
 
 ##### **Diagrama de Contexto** 
 
-![image](https://github.com/user-attachments/assets/6b8faefc-fc68-4e7f-ad49-69e93fc50500)
+![image](https://github.com/user-attachments/assets/884ddf25-617c-4c68-b36a-1b18e25456a8)
 
 ### 1.4 Descripción del Proceso de Interacción
 
