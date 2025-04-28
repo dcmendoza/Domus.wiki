@@ -1,10 +1,10 @@
-# Plan de negocio
+# Plan de negocios
 
----
-## Resumen ejecutivo
+
+## 1. Resumen ejecutivo
 
 ### Descripción del Negocio
-Nuestro negocio busca transformar la administración de conjuntos residenciales mediante una solución tecnológica basada en Odoo. La plataforma permitirá a los administradores gestionar pagos, control de personal, mantenimiento de infraestructura y comunicación con los residentes de manera eficiente y automatizada.
+Nuestro negocio busca transformar la administración de conjuntos residenciales mediante una solución tecnológica basada en Django como API y una aplicación wrapper en Flutter. La plataforma permitirá a los administradores gestionar pagos, control de personal, mantenimiento de infraestructura y comunicación con los residentes de manera eficiente y automatizada.
 
 ### Fundadores/Equipo de Gestión
 El equipo fundador está compuesto por estudiantes de ingeniería de sistemas, con experiencia en desarrollo de software y gestion de proyectos. Nuestro objetivo es ofrecer una solución robusta, accesible y escalable para administraciones residenciales.
@@ -27,11 +27,11 @@ Implementar nuevas funcionalidades.
 Expandir la solución a otras industrias y mercados.
 
 ---
-## Descripción del Negocio
+## 2. Descripción del Negocio
 
 ### Historia y Antecedentes
 El proceso de administración de conjuntos residenciales sigue dependiendo de métodos manuales como registros en papel, hojas de cálculo y comunicación informal. Esto genera problemas como errores en la facturación, retrasos en mantenimientos, falta de control sobre el personal de servicio y poca transparencia en la gestión financiera.
-Nuestro equipo identificó esta problemática al analizar la gestión de diversas propiedades horizontales, donde la automatización y digitalización eran inexistentes e inaccesibles debido a los altos costos de software propietario. Como respuesta, decidimos desarrollar una solución tecnológica accesible y escalable basada en Odoo Community Edition, una plataforma de código abierto que nos permite ofrecer una alternativa sin costos de licenciamiento y con alta personalización. La idea del proyecto nació con el objetivo de modernizar la administración residencial, optimizando procesos clave como la generación automática de facturas, el seguimiento de mantenimientos, la gestión de personal y la comunicación con residentes. A medida que validamos el concepto con administradores reales, identificamos que una herramienta centralizada podría generar mayor eficiencia operativa, ahorro de tiempo y reducción de errores administrativos.
+Nuestro equipo identificó esta problemática al analizar la gestión de diversas propiedades horizontales, donde la automatización y digitalización eran inexistentes e inaccesibles debido a los altos costos de software propietario. Como respuesta, decidimos desarrollar una solución tecnológica accesible y escalable basada en Django, una plataforma de código abierto que nos permite ofrecer una alternativa sin costos de licenciamiento y con alta personalización. La idea del proyecto nació con el objetivo de modernizar la administración residencial, optimizando procesos clave como la generación automática de facturas, el seguimiento de mantenimientos, la gestión de personal y la comunicación con residentes. A medida que validamos el concepto con administradores reales, identificamos que una herramienta centralizada podría generar mayor eficiencia operativa, ahorro de tiempo y reducción de errores administrativos.
 
 ### Misión y Visión
 #### Misión
@@ -55,7 +55,7 @@ Escuchamos activamente las necesidades de nuestros clientes y nos adaptamos a su
 Buscamos reducir el uso de papel y fomentar prácticas responsables a través de la digitalización de procesos administrativos.
 
 ---
-## Análisis del Mercado
+## 3. Análisis del Mercado
 
 ### Investigación de Mercado
 El mercado de software de administración de conjuntos residenciales está en crecimiento debido a la digitalización de procesos administrativos y la creciente demanda de soluciones eficientes para la gestión de propiedades horizontales. En Latinoamérica, aún existe una fuerte dependencia de procesos manuales, lo que representa una gran oportunidad para introducir una plataforma moderna y asequible como la nuestra.
@@ -92,10 +92,10 @@ Existen varias plataformas en el mercado que ofrecen funcionalidades similares, 
 * Properix: Carece de una gestión del personal, y no ofrece una buena experiencia movil.
 * ventajas competivas de nuestra solucion: Altamente personalizable según las necesidades de cada conjunto, integración completa de facturación, mantenimientos, control de personal y comunicación con residentes, interfaz intuitiva y fácil de usar, incluso para administradores sin conocimientos técnicos.
 ---
-## Producto o Servicio  
+## 4. Producto o Servicio  
 
 ### Descripción del Producto/Servicio  
-Nuestra plataforma digital, basada en Odoo Community Edition, optimiza la administración de conjuntos residenciales mediante la automatización de procesos clave.  
+Nuestra plataforma digital, basada en Django como API, optimiza la administración de conjuntos residenciales mediante la automatización de procesos clave.  
 
 **Módulos principales:**  
 - **Facturación y Finanzas:** Automatización de cobros, control de cuentas y reportes financieros.  
@@ -121,7 +121,7 @@ Nuestra plataforma se diferencia por su **accesibilidad, automatización y flexi
 5. **Innovación Continua:** Integración de tecnologías avanzadas y mejoras constantes.  
 
 ---
-## Implementación
+## 5. Implementación
 
 ### Cronograma
 La implementación del sistema **Domus** sigue una planificación en tres sprints, priorizando funcionalidades esenciales para el **MVP** y asegurando una entrega incremental del producto.  
@@ -156,12 +156,12 @@ La implementación del sistema **Domus** sigue una planificación en tres sprint
 - **Administradores Piloto:** Evaluación del sistema en ambientes reales.  
 
 #### **2. Tecnológicos**  
-- **Odoo Community Edition:** Base del sistema.  
+- **Django como API:** Base del sistema.  
 - **Servidores en la nube:** Hosting y almacenamiento de datos.  
 - **Herramientas de desarrollo:** GitHub, Docker, PostgreSQL.    
 
 ---
-## Riesgos y Contingencias
+## 6. Riesgos y Contingencias
 
 ### Análisis de Riesgos 
 En la implementación de **Domus**, se han identificado posibles riesgos en diversas áreas del proyecto. A continuación, se presentan los principales riesgos clasificados por su impacto y probabilidad:  
@@ -205,7 +205,7 @@ Para mitigar los riesgos identificados, se han definido las siguientes estrategi
    - Modelo de negocio escalable que permita ingresos recurrentes.  
 
 ---
-## Estrategia de Marketing y Ventas
+## 7. Estrategia de Marketing y Ventas
 Para posicionar Domus como la solución ideal en la administración de conjuntos residenciales, se plantea una estrategia de marketing enfocada en tres pilares: presencia digital, ventas directas y alianzas estratégicas.
 
 1. **Presencia Digital:**  
@@ -220,45 +220,61 @@ Para posicionar Domus como la solución ideal en la administración de conjuntos
    - Convenios con inmobiliarias y constructoras: Se buscarán alianzas con empresas que ya administran o construyen conjuntos para integrar Domus como parte de sus servicios.
 
 ---
-## Finanzas
-
+## 8. Finanzas
 
 ### Presupuesto pre-operación
 
 Este presupuesto contempla los costos necesarios para desarrollar y lanzar el sistema de administración de conjuntos residenciales **Domus**. Las fuentes de financiamiento se dividen entre aportes del equipo emprendedor y posibles fuentes externas (becas, convocatorias, etc.).
 
-| **Rubros**                                      | **Propio (equipo emprendedor)** | **Otras fuentes**           | **Total**       |
-|------------------------------------------------|----------------------------------|------------------------------|------------------|
-|  Personal (Desarrolladores, diseñador UI/UX)  | $5.000.000                       | $5.000.000                   | **$10.000.000**  |
-|  Equipos (Laptop, router, servidor local)     | $3.000.000                       | -                            | **$3.000.000**   |
-|  Software (Licencias, herramientas, hosting)   | $1.200.000                       | -                            | **$1.200.000**   |
-|  Materiales (papelería, tarjetas de presentación) | $300.000                     | -                            | **$300.000**     |
-|  Salidas de campo (visitas a unidades residenciales) | $500.000                   | -                            | **$500.000**     |
-|  Material bibliográfico (libros, referencias técnicas) | $200.000                   | -                            | **$200.000**     |
-|  Publicaciones, patentes o registro de software | -                             | -                            | **$0**           |
-|  Servicios técnicos (consultoría, diseño gráfico) | $1.500.000                  | -                            | **$1.500.000**   |
-|  Viajes (transporte para reuniones o eventos)  | $300.000                         | -                            | **$300.000**     |
-| **TOTAL**                                       | **$12.000.000**                 | **$5.800.000**               | **$17.800.000**  |
+| **RUBROS** | **FUENTE - Propio (equipo emprendedor)** | **FUENTE - Otras fuentes (Inversionistas)** | **TOTAL (COP)** |
+|:-----------|:----------------------------------------|:-------------------------------------------|:----------------|
+| **PERSONAL** | $12.000.000 | $8.000.000 | **$20.000.000** |
+| **EQUIPOS** | $6.000.000 | $4.000.000 | **$10.000.000** |
+| **SOFTWARE** | $1.000.000 | $500.000 | **$1.500.000** |
+| **MATERIALES** | $500.000 | $300.000 | **$800.000** |
+| **SALIDAS DE CAMPO** | $300.000 | $200.000 | **$500.000** |
+| **MATERIAL BIBLIOGRÁFICO** | $200.000 | $100.000 | **$300.000** |
+| **PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE** | $1.500.000 | $1.000.000 | **$2.500.000** |
+| **SERVICIOS TÉCNICOS** | $2.000.000 | $1.500.000 | **$3.500.000** |
+| **VIAJES** | $300.000 | $200.000 | **$500.000** |
+| **TOTAL** | **$23.800.000** | **$15.800.000** | **$39.600.000** |
+
+### Notas para la tabla
+* Personal: Salario simbólico para desarrolladores y diseñadores (ej: 2 devs + 1 UX/UI part-time durante 3 meses).
+
+* Equipos: Compra o actualización de portátiles y celulares para pruebas (MacBook, Android, iPhone gama media).
+
+* Software: Suscripciones de herramientas de desarrollo (ej: GitHub Pro, Figma Pro, gastos de servidores como AWS o Digital Ocean).
+
+* Materiales: Papelería, merchandising para presentaciones o pruebas piloto.
+
+* Salidas de campo: Visitas a conjuntos residenciales para demos y retroalimentación directa.
+
+* Material bibliográfico: Libros, guías de mejores prácticas en administración de propiedades y desarrollo ágil.
+
+* Publicaciones, patentes o registro: Pago de registro de marca o propiedad intelectual básica en Colombia (SIC).
+
+* Servicios técnicos: Asesorías legales, contables y de seguridad informática para garantizar el cumplimiento normativo.
+
+* Viajes: Transporte dentro de Medellín/Valle de Aburrá para visitas comerciales y alianzas.
 
 ---
 
 ### Presupuesto de la Operación
 
-
 #### Costos Fijos (Mensuales)
 
 Estos costos se mantienen constantes, independientemente del número de clientes atendidos.
 
-| **Rubro**                           | **Valor mensual (COP)** |
-|------------------------------------|--------------------------|
-| Sueldo de desarrollador backend    | $2.000.000               |
-| Sueldo de desarrollador frontend   | $2.000.000               |
-| Soporte y mantenimiento técnico    | $1.000.000               |
-| Hosting (servidor VPS, base de datos) | $600.000              |
-| Dominio y servicios asociados      | $100.000                 |
-| Internet y servicios generales     | $300.000                 |
-| Licencias de software o APIs       | $500.000                 |
-| **Total mensual**                  | **$6.500.000**           |
+| **Rubro** | **Valor mensual (COP)** |
+|:----------|:------------------------|
+| Hosting y servidores en la nube (AWS/Digital Ocean) | $300.000 |
+| Mantenimiento técnico y actualizaciones del sistema | $400.000 |
+| Pago de licencias y herramientas de desarrollo (GitHub, Figma, etc.) | $100.000 |
+| Soporte al cliente (1 persona medio tiempo) | $1.200.000 |
+| Publicidad digital básica (campañas en redes sociales) | $400.000 |
+| Servicios contables y legales | $500.000 |
+| **Total Costos Fijos** | **$2.900.000** |
 
 ---
 
@@ -266,34 +282,45 @@ Estos costos se mantienen constantes, independientemente del número de clientes
 
 Estos costos dependen directamente del número de clientes activos en el sistema.
 
-| **Rubro**                                        | **Valor por cliente (COP)** |
-|-------------------------------------------------|------------------------------|
-| Consumo de servidor por cliente                 | $500                         |
-| Soporte personalizado o incidencias             | $10.000                      |
-| Notificaciones por correo / push                | $200                         |
-| Costos administrativos por cliente              | $300                         |
-| **Total por cliente**                           | **$2.000**                   |
+| **Rubro** | **Valor por cliente (COP)** |
+|:----------|:----------------------------|
+| Configuración inicial personalizada para cada conjunto | $150.000 |
+| Costo adicional por uso de recursos en servidor (incremento por cliente) | $50.000 |
+| Soporte adicional específico por conjunto (si aplica) | $80.000 |
+| **Total Costos Variables por cliente** | **$280.000** |
 
 ---
 
-### Proyección en el primer año de operación:
+### Primer año de operación:
 
-| Mes              | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  | 10 | 11 | 12 |
-|------------------|----|----|----|----|----|----|----|----|----|----|----|----|
-| Clientes         | 2  | 4  | 6  | 8  | 10 | 12 | 14 | 16 | 18 | 20 | 22 | 24 |
-| Ingresos (COP)   |200k|400k|600k|800k|1M |1.2M|1.4M|1.6M|1.8M|2M |2.2M|2.4M|
-| Egresos (COP)    |6.504M|6.508M|6.512M|6.516M|6.520M|6.524M|6.528M|6.532M|6.536M|6.540M|6.544M|6.548M|
-| Total (COP)      |-6.304M|-6.108M|-5.912M|-5.716M|-5.520M|-5.324M|-5.128M|-4.932M|-4.736M|-4.540M|-4.344M|-4.148M|
+#### Producto o Servicio a ofrecer y Valor por Cliente
 
-### Balance y punto de equilibrio
-
-No se alcanza el punto de equilibrio en el primer año,Para alcanzarlo, los ingresos mensuales deberían superar los 6.500.000 COP aproximadamente.
-Necesitarías al menos 65 clientes activos mensuales para llegar al punto de equilibrio bajo este modelo (suponiendo 100.000 COP por cliente).
-
-<img width="645" alt="image" src="https://github.com/user-attachments/assets/7a10020b-3fbe-489b-ba6f-3201a3afe936" />
-
+| **Producto o Servicio** | **Valor por Unidad o Cliente (COP)** |
+|:-------------------------|:------------------------------------|
+| Suscripción mensual a la plataforma Domus (administración de conjunto) | $400.000 |
 
 ---
 
+#### Proyección en el Primer Año de Operación
+
+| **Mes** | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
+|:--------|--:|--:|--:|--:|--:|--:|--:|--:|--:|---:|---:|---:|
+| **Clientes o Ventas estimados** | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| **Ingresos (COP)** | 800.000 | 1.200.000 | 1.600.000 | 2.000.000 | 2.400.000 | 2.800.000 | 3.200.000 | 3.600.000 | 4.000.000 | 4.400.000 | 4.800.000 | 5.200.000 |
+| **Egresos (COP)** | 3.460.000 | 3.740.000 | 4.020.000 | 4.300.000 | 4.580.000 | 4.860.000 | 5.140.000 | 5.420.000 | 5.700.000 | 5.980.000 | 6.260.000 | 6.540.000 |
+| **Total (Ingresos - Egresos)** | -2.660.000 | -2.540.000 | -2.420.000 | -2.300.000 | -2.180.000 | -2.060.000 | -1.940.000 | -1.820.000 | -1.700.000 | -1.580.000 | -1.460.000 | -1.340.000 |
+
+---
+
+#### Balance y Punto de Equilibrio
+
+Actualmente, proyectando ventas de suscripciones progresivas mes a mes, los ingresos **aún no alcanzan** a cubrir todos los costos fijos + variables durante el primer año.  
+El **punto de equilibrio** se alcanzaría aproximadamente cuando haya **más de 25 clientes activos**, ya que cada cliente adicional cubre más rápidamente la diferencia entre ingresos y egresos.
+
+Para lograr equilibrio antes del segundo año, se plantean estrategias como:
+- Optimizar costos fijos (por ejemplo, usar servidores más económicos o en demanda).
+- Mejorar el marketing para acelerar la captación de clientes.
+- Ofrecer servicios premium adicionales a los clientes actuales.
 
 
+---
