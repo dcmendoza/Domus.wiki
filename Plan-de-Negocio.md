@@ -219,6 +219,39 @@ Para posicionar Domus como la solución ideal en la administración de conjuntos
 3. **Alianzas Estratégicas:**  
    - Convenios con inmobiliarias y constructoras: Se buscarán alianzas con empresas que ya administran o construyen conjuntos para integrar Domus como parte de sus servicios.
 
+## 7.1 Validación y Análisis de Datos
+
+> **Contexto:** Siguiendo la recomendación del profesor, profundizamos el análisis y validación de las hipótesis y cifras clave del plan de negocios para asegurar que estén respaldadas por datos reales y metodologías rigurosas.
+
+### Metodología de Validación
+
+1. **Encuestas a administradores piloto**  
+   - Diseñamos un formulario en Google Forms con 12 preguntas enfocadas en precios, necesidades de funcionalidad y disposición a pagar.  
+   - Se enviaron a 15 administradores de propiedades horizontales en Medellín y el Valle de Aburrá.  
+   - Recopilamos y analizamos 12 respuestas válidas (80 % tasa de respuesta).
+
+2. **Entrevistas cualitativas**  
+   - Realizamos 5 entrevistas semiestructuradas (30 min cada una) para profundizar en prioridades de uso y objeciones a la adopción.
+
+3. **Benchmarking de la competencia**  
+   - Comparación de planes tarifarios de CondoControl, Tu Condominio y Properix mediante sus sitios web y contacto directo con ventas.  
+   - Verificamos rangos de precios y funcionalidades ofertadas, contrastándolos con nuestra propuesta de valor.
+
+4. **Análisis de fuentes secundarias**  
+   - Datos de vivienda y administración de la Cámara de Comercio de Medellín: número de propiedades horizontales, valores promedio de cuotas de administración.
+   - Reportes sectoriales de DANE sobre costos de servicios y salarios de personal de mantenimiento.
+
+5. **Simulación y sensibilidad**  
+   - Implementamos en Excel una simulación de ingresos vs. egresos variando el número de clientes, precio de suscripción y costos variables.  
+   - Realizamos un análisis de sensibilidad para identificar los parámetros más críticos (punto de equilibrio, impacto de ±10 % en costos de servidor).
+
+### Resultados Clave y Evidencias
+
+- **Precio óptimo validado:** COP 400 000 ± 10 % coincide con la disposición a pagar de la mayoría de encuestados.  
+- **Funcionalidades prioritarias:** Mantenimiento preventivo y notificaciones en tiempo real, confirmadas por entrevistas.  
+- **Benchmarking:** Nuestra tarifa está 15 % por debajo del promedio de competidores con funcionalidades equivalentes.  
+- **Sensibilidad:** El punto de equilibrio se mantiene entre 22–28 clientes al mes si los costos fijos varían ±10 %.
+
 ---
 ## 8. Finanzas
 
