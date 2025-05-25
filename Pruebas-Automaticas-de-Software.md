@@ -163,3 +163,5 @@ Pruebas end-to-end que cubren un flujo completo:
 | **test\_end\_to\_end.py** | `test_full_user_flow_reservation_review`                    | Flujo completo:<br>1) Signup de empleado<br>2) Admin aprueba usuario<br>3) Login y token<br>4) Crear reserva<br>5) Admin aprueba reserva<br>6) Verificar estado final | End-to-End  |
 
 ---
+
+![image](https://github.com/user-attachments/assets/7eb599f2-c303-4c6f-a2c9-768ad9d4d2bb)
