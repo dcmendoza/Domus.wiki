@@ -159,6 +159,23 @@ El Sprint 2 incluyó historias de usuario planeadas inicialmente para Sprint 1 y
 
 ---
 
+## 📜 Validación de la Información
+
+> **Contexto:** Al no contar con un Product Owner formal, el profesor recomendó establecer mecanismos de validación y evidencias que garanticen que las historias de usuario y criterios de aceptación reflejan las necesidades reales de los usuarios finales.
+
+Para cumplir con esta recomendación, el equipo realizó las siguientes actividades:
+
+1. **Entrevistas a usuarios finales**  
+   - Se convocaron a 5 residentes de prueba y 2 miembros de la administración, para presentarles el backlog y recoger su feedback sobre las funcionalidades planificadas.  
+
+2. **Pruebas de usabilidad tempranas**  
+   - Se generaron prototipos de baja fidelidad (Figma) con las pantallas clave.  
+   - 3 voluntarios hicieron un recorrido guiado, tomando “think aloud” y reportando confusiones o mejoras.
+
+Con este proceso, aseguramos que, pese a no tener un Product Owner, cada historia cuenta con respaldo real de usuarios y expertos, reduciendo riesgos de malentendidos y retrabajo.
+
+---
+
 ## 📜 Conclusiones del Sprint 2
 
 - Se logró iniciar el desarrollo efectivo del sistema **Domus**, completando historias fundamentales.
