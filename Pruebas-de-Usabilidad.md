@@ -1,6 +1,6 @@
 # 📋 Protocolo de Pruebas de Usabilidad
 
-**Proyecto:** Domus - Sistema de Gestión de Conjuntos Residenciales  
+**Proyecto:** Domus – Sistema de Gestión de Conjuntos Residenciales  
 **Versión:** Sprint 2 (Finalizado)  
 **Fecha de Planeación:** 23 de Abril de 2025  
 
@@ -8,89 +8,136 @@
 
 ## 1. Objetivo de las Pruebas
 
-El objetivo de estas pruebas de usabilidad es evaluar la facilidad de uso, eficiencia, efectividad y satisfacción de los usuarios finales al interactuar con las funcionalidades implementadas hasta el Sprint 2 del sistema Domus.  
-La prueba permitirá identificar problemas de diseño y experiencia de usuario para priorizar mejoras en el Sprint 3.
+**Meta general:**  
+Verificar que los usuarios de los distintos perfiles (administrador, propietario, empleado) puedan completar tareas clave sin ayuda, en un tiempo razonable, y con alto grado de satisfacción.
+
+**Criterios específicos de éxito:**  
+- ≥ 80 % de tareas completadas correctamente.  
+- Tiempo medio de cada tarea ≤ 40 segundos (o ≤ 20 segundos para tareas críticas).  
+- Puntuación de satisfacción ≥ 4/5.
 
 ---
 
-## 2. Funcionalidades a Evaluar
+## 2. Preparación de la Sesión de Prueba
 
-Se evaluarán las funcionalidades que fueron completadas hasta el cierre del Sprint 2:
+1. **Asignar rol de moderador y observador**  
+   - Moderador: guía al participante y lee las instrucciones.  
+   - Observador: registra tiempos, errores y toma notas.
 
-- Registrar horarios de trabajo del personal
-- Aprobar o rechazar reservas de áreas comunes
-- Asignar responsables a tareas de mantenimiento
-- Reservar áreas comunes
-- Registrar en el sistema con credenciales
-- Gestionar roles y permisos de usuarios
-- Registrar mantenimientos programados
-- Solicitar permisos e incapacidades como empleado
-- Aprobar permisos e incapacidades del personal
-- Recibir confirmación de reserva por correo
-- Recibir notificaciones en tiempo real
-- Recuperar contraseña en caso de olvido
-- Recibir notificaciones sobre cambios en turnos
+2. **Entorno y equipo**  
+   - Sala silenciosa o conexión estable para sesiones remotas (Zoom con pantalla compartida).  
+   - Disponer de 1 smartphone (Android o iOS) con la app preinstalada y datos de prueba.  
+   - Portátil con cronómetro, cuaderno de observación y cuestionario impreso (o formulario en Google Forms).
 
----
+3. **Documentos y plantillas**  
+   - **Guion de prueba**: listado de tareas y frases exactas a leer.  
+   - **Ficha de observación** (tabla con columnas: Tarea, Inicio (hh:mm:ss), Fin, Éxito (✔/✖), Errores, Comentarios).  
+   - **Cuestionario post-tarea**: 3 preguntas breves por tarea (¿Fue fácil?, ¿Le resultó intuitivo?, ¿Comentarios?).  
+   - **Encuesta de satisfacción global** (5 ítems en escala Likert 1–5).
 
-## 3. Público Objetivo
-
-| **Rol**                    | **Descripción** |
-|------------------------------|-----------------|
-| Administradores de Conjunto  | Gestionan mantenimientos, personal y reservas. |
-| Propietarios de Apartamentos | Reservan áreas comunes y reciben notificaciones. |
-| Personal del Conjunto        | Consultan turnos de trabajo, permisos e incapacidades. |
-
-Los usuarios finales participantes reflejarán estos perfiles reales de uso.
+4. **Briefing al participante** (máximo 2 min)  
+   - “Gracias por participar. No buscamos evaluar sus habilidades, sino la aplicación. Complete las tareas pensando en cómo usaría Domus en su día a día. Puede hablar en voz alta si lo desea.”
 
 ---
 
-## 4. Tareas a Realizar en las Pruebas
+## 3. Funcionalidades y Tareas
 
-Cada usuario deberá completar tareas específicas en la aplicación móvil/web:
+| **ID** | **Funcionalidad**                                 | **Tarea**                                                                                  | **Tiempo Límite** |
+|:------:|---------------------------------------------------|--------------------------------------------------------------------------------------------|:-----------------:|
+| T1     | Inicio de sesión                                  | “Por favor, inicie sesión con el usuario demo ‘admin@domus.test’ y contraseña ‘Domus123’.” | 30 s             |
+| T2     | Recuperar contraseña                              | “Ha olvidado su contraseña. Use la opción ‘¿Olvidó su contraseña?’ y escriba su email.”     | 40 s             |
+| T3     | Consulta de horario                               | “Acceda al módulo ‘Horarios’ y muestre el turno del empleado ‘Carlos Pérez’ para hoy.”     | 20 s             |
+| T4     | Solicitar permiso/incapacidad                     | “Como empleado, solicite un permiso del 30 de mayo al 2 de junio, motivo ‘salud’.”         | 35 s             |
+| T5     | Aprobar/rechazar reserva (administrador)          | “Como administrador, rechace la reserva del salón comunal programada para mañana.”         | 25 s             |
+| T6     | Reservar área común (propietario)                 | “Reserve el salón comunal para el 5 de junio de 2 pm a 4 pm.”                              | 25 s             |
+| T7     | Notificaciones en tiempo real                     | “Active su canal de notificaciones push y muéstrame cómo llega un aviso de limpieza.”      | 30 s             |
+| T8     | Aprobar permiso del personal                      | “Aprobar la incapacidad solicitada por ‘María Gómez’ del 1 al 3 de mayo.”                  | 25 s             |
+| T9     | Confirmación de reserva por correo/notificación    | “Verifique el correo de confirmación de la reserva que acabó de crear.”                    | 30 s             |
+| T10    | Asignar responsable a tarea de mantenimiento      | “Asignar a ‘Luis Torres’ la tarea de revisión de ascensor para el 10 de mayo.”             | 30 s             |
 
-| **Tarea** | **Descripción** |
-|-----------|-----------------|
-| T1 | Iniciar sesión en el sistema con credenciales. |
-| T2 | Recuperar la contraseña en caso de olvido. |
-| T3 | Consultar el horario de trabajo asignado. |
-| T4 | Solicitar un permiso o incapacidad como empleado. |
-| T5 | Aprobar o rechazar una reserva de área común (administrador). |
-| T6 | Reservar un área común (propietario/residente). |
-| T7 | Recibir y consultar notificaciones en tiempo real. |
-| T8 | Aprobar permisos e incapacidades del personal (administrador). |
-| T9 | Consultar confirmación de reserva por correo o notificación. |
-| T10 | Asignar un responsable a una tarea de mantenimiento. |
-
----
-
-## 5. Perfil de los Participantes
-
-- Número de participantes esperados: 6
-- Perfil:
-  - 2 Administradores del conjunto
-  - 2 Propietarios de apartamentos
-  - 2 Empleados del conjunto
-- Experiencia previa en uso de aplicaciones móviles: Mixta (baja a moderada).
+> **Nota:** Lee cada tarea exactamente como está escrita; no ofrezcas pistas adicionales.
 
 ---
 
-## 6. Plataforma de Prueba
+## 4. Ejecución de la Prueba
 
-- **Dispositivos móviles:** Smartphones Android / iOS
-- **Navegador web:** Versión de escritorio accesible vía Chrome/Edge
-- **Ambiente de pruebas:** Versión de preproducción de la app Domus (sin datos reales).
+1. **Recepción del participante**  
+   - Verificar consentimiento firmado y explicar confidencialidad.  
+   - Ajustar micrófono y grabación de pantalla (si aplica).
+
+2. **Comienzo de la sesión**  
+   - Moderador lee la tarea T1.  
+   - Observador inicia cronómetro en el momento en que entrega el dispositivo.
+
+3. **Registro de datos**  
+   - Anotar hora de inicio y fin de cada tarea.  
+   - Marcar ✔ si completó la tarea sin ayuda; ✖ si solicitó pista o no la completó.  
+   - Anotar cada error observado (clic equivocado, menú confuso).
+
+4. **Post-tarea inmediata**  
+   - Entregar cuestionario breve de 3 ítems para esa tarea.  
+   - Dejar 30 s para respuesta abierta y notas.
+
+5. **Repetir para T2–T10**  
+   - Entre tareas, dar “Descanso” de 10 s sin comentarios.
+
+6. **Encuesta de satisfacción global**  
+   - Aplicar al finalizar todas las tareas.  
+   - Preguntas tipo Likert (1=Muy difícil, 5=Muy fácil).
+
+7. **Debriefing**  
+   - Agradecer y preguntar: “¿Algo que no hayamos cubierto y que considere importante?”  
+   - Recoger comentarios orales adicionales.
 
 ---
 
-## 7. Metodología de Prueba
+## 5. Criterios de Análisis
 
-- Modalidad: Presencial y virtual (dependiendo del participante).
-- Método de observación:
-  - Grabación de pantalla en móvil (opcional).
-  - Anotaciones manuales del observador.
-- Sesiones individuales de prueba (1 usuario por sesión).
-- Tiempo estimado por sesión: 30 a 40 minutos.
+- **Tasa de éxito por tarea:** % usuarios con ✔.  
+- **Tiempo medio y desviación estándar** (en segundos) por tarea.  
+- **Número de errores** promedio por tarea.  
+- **Nivel de satisfacción** medio (Likert) por tarea y global.  
+- **Patrones cualitativos** en comentarios libres.
+
+---
+
+## 6. Informe de Resultados
+
+1. **Tabla de resultados consolidada**  
+   | Tarea | Éxito (%) | Tiempo medio (s) | Errores medios | Satisfacción (1–5) |
+   |-------|-----------|------------------|----------------|--------------------|
+   | T1    |           |                  |                |                    |
+   | …     |           |                  |                |                    |
+
+2. **Gráficos**  
+   - Barras de éxito por tarea.  
+   - Líneas de tiempo promedio.  
+
+3. **Hallazgos clave**  
+   - Tareas con éxito < 80 % → requerir rediseño urgente.  
+   - Tareas con tiempo > límite → simplificar flujo o accesos directos.  
+   - Comentarios recurrentes → detallar recomendaciones.
+
+4. **Recomendaciones de mejora**  
+   - Listado priorizado según impacto y esfuerzo.  
+   - Propuesta de prototipos de baja fidelidad (si aplica).
+
+5. **Anexos**  
+   - Copias de los cuestionarios.  
+   - Transcripciones de comentarios hablados.  
+   - Enlaces a grabaciones de pantalla.
+
+---
+
+## 7. Cronograma de Ejecución
+
+| Actividad                         | Responsable      | Fecha             | Duración Estimada |
+|-----------------------------------|------------------|-------------------|-------------------|
+| Preparación (plantillas, login)   | Equipo UX       | 23 de Abril 2025  | 1 día             |
+| Reclutamiento de participantes    | Equipo de Pruebas| 24–25 de Abril    | 2 días            |
+| Sesiones de prueba (6 participantes)| Moderador/Observador | 26–30 de Abril    | 5 días            |
+| Análisis de datos                 | Observador       | 1–2 de Mayo 2025  | 2 días            |
+| Entrega de informe final          | Equipo UX/PM     | 5 de Mayo 2025    | 1 día             |
 
 ---
 
@@ -122,7 +169,7 @@ Durante las pruebas, se medirán los siguientes indicadores:
 | Planeación de pruebas | 23 de Abril de 2025 |
 | Ejecución de pruebas | Sprint 3 (24 de Abril - 14 de Mayo de 2025) |
 
-
+---
 
 # Prueba de Usabilidad: Consulta de Horario del Personal
 
