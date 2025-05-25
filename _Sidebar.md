@@ -7,7 +7,7 @@
 - [🧩 Prototipo Interactivo](./prototipo)
 - [🤝 Evidencias de Ceremonias](./Evidencias_de_ceremonias)
 - [👤 Protocolo de Pruebas de Usabilidad](./Protocolo_Pruebas_de_Usabilidad)
-- [👤 Pruebas de Usabilidad](./Pruebas_de_Usabilidad)
+- [👤 Pruebas de Usabilidad](./Prueba_de_Usabilidad)
 - [📌 Backlog](https://github.com/users/dcmendoza/projects/11)
 
 ---
