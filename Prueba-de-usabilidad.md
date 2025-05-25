@@ -1,6 +1,6 @@
 # Prueba de Usabilidad: Consulta de Horario del Personal
 
-## 🎯 Objetivo de la Prueba
+## Objetivo de la Prueba
 
 El objetivo principal de esta prueba de usabilidad fue evaluar si los administradores de conjuntos residenciales pueden encontrar de manera rápida y eficiente el horario asignado del personal dentro de la aplicación Domus. Se buscó validar que la interfaz sea intuitiva y que el flujo de navegación permita acceder a esta información en un tiempo razonable sin necesidad de entrenamiento previo.
 
@@ -44,5 +44,3 @@ La prueba se realizó con 5 usuarios potenciales, seleccionados por su similitud
 ## Conclusión
 
 La prueba de usabilidad fue un éxito rotundo. Todos los participantes encontraron el horario del personal en menos de 20 segundos, cumpliendo ampliamente con el objetivo establecido. Esto demuestra que la interfaz actual es efectiva y fácil de usar para los administradores. Se recomienda únicamente considerar pequeñas mejoras visuales sugeridas para aumentar aún más la velocidad de identificación de los botones.
-
-Esta validación respalda que la funcionalidad de consulta de horarios está lista para su lanzamiento en producción.
