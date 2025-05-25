@@ -1,7 +1,7 @@
 # 📚 **Wiki**
 
 - [🏠 Home](./Home)
-- [0️⃣ Entrega 0](./Entrega0)
+- [0️⃣ Generalidades del Proyecto](./Generalidades)
 - [🧑‍💼 Plan de Negocio](./Plan_de_negocio)
 - [🆔 Identidad de Marca](./Identidad_de_marca)
 - [🧩 Prototipo Interactivo](./prototipo)
