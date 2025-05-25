@@ -2,12 +2,12 @@
 
 - [🏠 Home](./Home)
 - [0️⃣ Generalidades del Proyecto](./Generalidades)
-- [🧑‍💼 Plan de Negocio](./Plan_de_negocio)
-- [🆔 Identidad de Marca](./Identidad_de_marca)
-- [🧩 Prototipo Interactivo](./prototipo)
-- [🤝 Evidencias de Ceremonias](./Evidencias_de_ceremonias)
-- [👤 Protocolo de Pruebas de Usabilidad](./Protocolo-Pruebas-de-Usabilidad)
-- [👤 Pruebas de Usabilidad](./Prueba-de-usabilidad)
+- [🧑‍💼 Plan de Negocio](./Plan-de-Negocio)
+- [🆔 Identidad de Marca](./Identidad-de-Marca)
+- [🧩 Prototipo Interactivo](./Prototipo)
+- [🤝 Evidencias de Ceremonias](./Evidencias-de-Ceremonias)
+- [👤 Pruebas de Usabilidad](./Pruebas-de-Usabilidad)
+- [🤖 Pruebas Automaticas de Software](./Pruebas-Automaticas-de-Software)
 - [📌 Backlog](https://github.com/users/dcmendoza/projects/11)
 
 ---
